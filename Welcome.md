@@ -1,0 +1,1 @@
+As part of a object oriented programming course at the university of southern Denmark, I have been tasked to do a project in Java, using Github to collaborate. This is the repository for that project.
